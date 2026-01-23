@@ -11,9 +11,14 @@ const AboutMeText = () => {
         development, <br />Data Structures & Algorithms and building real-world
         projects <br />that solve meaningful problems.
       </p>
-      <button className="border border-orange rounded-full py-2 px-4 text-lg flex items-center mt-10 hover:bg-orange hover:text-cyan transition-all duration-500 cursor-pointer md:self-start sm:self-center">
+      <a
+        href="/resume/rishabh_resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="border border-orange rounded-full py-2 px-4 text-lg flex items-center mt-10 hover:bg-orange hover:text-cyan transition-all duration-500 cursor-pointer md:self-start sm:self-center"
+      >
         My Resume
-      </button>
+      </a>
     </div>
   );
 };

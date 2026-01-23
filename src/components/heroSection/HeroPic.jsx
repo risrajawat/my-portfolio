@@ -10,15 +10,24 @@ const HeroPic = () => {
       initial="hidden"
       whileInView="show"
       viewport={{ once: false, amount: 0 }}
-      className="h-full flex items-center justify-center"
+      className="relative flex items-center justify-center w-[500px] h-[500px] sm:w-[400px] sm:h-[400px]"
     >
-      <img
-        src="../../public/images/rimg.jpg"
-        alt="Rishabh Singh"
-        className="max-h-[450px] w-auto"
-      />
-      <div className="absolute -z-10 flex justify-center items-center w-[500px] h-[500px] sm:w-[400px] sm:h-[400px] animate-pulse">
-        <PiHexagonThin className="w-full h-full text-cyan blur-md animate-[spin_20s_linear_infinite]" />
+      {/* Rotating Hexagon */}
+      <PiHexagonThin className="absolute inset-0 w-full h-full text-cyan blur-md animate-[spin_20s_linear_infinite]" />
+
+      {/* Image inside hexagon */}
+      <div
+        className="w-[85%] h-[85%] flex items-center justify-center"
+        style={{
+          clipPath:
+            "polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%)",
+        }}
+      >
+        <img
+          src="/images/rishabh1.png"
+          alt="Rishabh Singh"
+          className="w-full h-full object-contain scale-[0.95]"
+        />
       </div>
     </motion.div>
   );

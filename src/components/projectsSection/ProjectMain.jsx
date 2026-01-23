@@ -8,28 +8,28 @@ const projects = [
   {
     name: "Gemini AI",
     align: "right",
-    image: "../../public/images/gemini.png",
+    image: "/images/gemini.png",
     link: "https://gemini-ai-indol.vercel.app/",
   },
 
   {
     name: "To-Do App",
     align: "left",
-    image: "../../public/images/todo.png",
+    image: "/images/todo.png",
     link: "https://to-do-app-nine-jet.vercel.app/",
   },
 
   {
     name: "My Portfolio",
     align: "right",
-    image: "../../public/images/portfolio.png",
+    image: "/images/banner.png",
     link: "https://github.com/risrajawat/my-portfolio",
   },
 
   {
     name: "Wanderlust",
     align: "left",
-    image: "../../public/images/hotel.jpg",
+    image: "/images/hotel.jpg",
     link: "https://github.com/risrajawat/WanderLust",
   },
 ];
